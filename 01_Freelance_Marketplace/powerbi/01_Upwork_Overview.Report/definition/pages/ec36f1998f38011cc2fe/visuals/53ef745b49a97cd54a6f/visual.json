@@ -27,7 +27,8 @@
                       "color": "rgba(0, 4, 9, 0.59)"
                     }
                   }
-                ]
+                ],
+                "horizontalTextAlignment": "right"
               }
             ]
           }

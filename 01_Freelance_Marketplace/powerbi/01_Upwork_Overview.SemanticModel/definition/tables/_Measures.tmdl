@@ -77,6 +77,11 @@ table _Measures
 	measure 'Is VIP Client' = IF([Client Rank] <= 10, "VIP", "Normal")
 		lineageTag: 090b3597-e949-4f72-9cfc-37f822774f9a
 
+	measure 'Net VIP' = CALCULATE([Total Net Earnings], Clients[VIP Flag] = "VIP")
+		lineageTag: 7b4762f3-7895-44e6-8219-4c06a766d16e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column Value
 		isHidden
 		formatString: 0
