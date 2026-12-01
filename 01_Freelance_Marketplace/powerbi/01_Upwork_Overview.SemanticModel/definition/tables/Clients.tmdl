@@ -49,6 +49,20 @@ table Clients
 
 		annotation UnderlyingDateTimeDataType = Date
 
+	column 'Total Net per Client' = COALESCE(CALCULATE(SUM(Payments[Net Earnings])), 0)
+		lineageTag: 5a100dd7-52c2-4feb-b071-fdeafdd2cab5
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'VIP Flag' = IF(RANKX(ALL(Clients), Clients[Total Net per Client], , DESC) <= 10, "VIP", "Normal")
+		lineageTag: e9156ba9-ef30-494b-9501-ee034acdcb26
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Clients = m
 		mode: import
 		source =

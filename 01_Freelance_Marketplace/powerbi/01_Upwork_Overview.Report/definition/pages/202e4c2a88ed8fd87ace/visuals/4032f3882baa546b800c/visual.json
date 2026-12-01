@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "4032f3882baa546b800c",
   "position": {
-    "x": 1330.3937007874017,
-    "y": 35.275590551181104,
+    "x": 1237.1653543307086,
+    "y": 45.354330708661422,
     "z": 2000,
     "height": 262.04724409448818,
     "width": 279.68503937007875,
@@ -34,5 +34,23 @@
       }
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "130b564bd0d68c0f304f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Avg Deal Size"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

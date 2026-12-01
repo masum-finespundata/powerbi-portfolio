@@ -4,10 +4,10 @@
   "position": {
     "x": 1362,
     "y": 180,
-    "z": 7001,
+    "z": 8000,
     "height": 186,
     "width": 280,
-    "tabOrder": 7001
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "f81f2cac91914542edef",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Net YTD"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

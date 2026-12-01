@@ -4,10 +4,10 @@
   "position": {
     "x": 1458,
     "y": 610,
-    "z": 7005,
+    "z": 12000,
     "height": 150,
     "width": 406,
-    "tabOrder": 7005
+    "tabOrder": 12000
   },
   "visual": {
     "visualType": "tableEx",
@@ -76,65 +76,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "1c7736d03cb4d697e9cc",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Calendar"
-              }
-            },
-            "Property": "Year"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "8ac8aa8e3bc401be9a3d",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Total Net Earnings"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "bf0e5b9c817062952fd5",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Net YTD"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "46b4f514127d959829ab",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Net Last Year"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

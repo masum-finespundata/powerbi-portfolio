@@ -51,6 +51,32 @@ table _Measures
 		formatString: 0.0
 		lineageTag: adbdc1a8-e57d-41c5-976a-7e432db9f475
 
+	measure 'Net Completed' = CALCULATE([Total Net Earnings], Contracts[Status] = "Completed")
+		lineageTag: 8ab74411-b295-4980-bf7d-24ab4a5f6f78
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Net USA' = CALCULATE([Total Net Earnings], Clients[Country] = "USA")
+		lineageTag: 6eac3163-819a-4f7d-a6ac-773d4c979523
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Proposals Fast' = CALCULATE([Total Proposals], Proposals[ResponseTime_Hours] <= 6)
+		formatString: 0
+		lineageTag: 2d40eadc-928c-4e9a-85d4-851a2db0ce5b
+
+	measure 'Win Rate Fast' = DIVIDE(CALCULATE([Total Contracts], Proposals[ResponseTime_Hours] <= 6), [Proposals Fast])
+		lineageTag: 3a065f0c-2baa-40b0-bb88-0ed71b1b0f32
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Client Rank' = RANKX(ALL(Clients[ClientName]), [Total Net Earnings], , DESC)
+		formatString: 0
+		lineageTag: c4605cc3-4b55-40c4-8723-4538d9016d42
+
+	measure 'Is VIP Client' = IF([Client Rank] <= 10, "VIP", "Normal")
+		lineageTag: 090b3597-e949-4f72-9cfc-37f822774f9a
+
 	column Value
 		isHidden
 		formatString: 0
