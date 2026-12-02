@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 56
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 365,
+            "y": 0
+          },
+          "nodeIndex": "Calendar",
+          "nodeLineageTag": "c93f029e-f4a4-4860-b8f4-72df37caa2ef",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 438,
+            "y": 255
+          },
+          "nodeIndex": "Customers",
+          "nodeLineageTag": "4d9d2b17-a965-417d-9921-ab06f39da2e3",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 139,
+            "y": 255
+          },
+          "nodeIndex": "Orders",
+          "nodeLineageTag": "783581c8-fefc-4d60-87f1-0c2450ea5875",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 0
+          },
+          "nodeIndex": "Products",
+          "nodeLineageTag": "2b084f33-8436-435d-b29f-683495741c19",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 3
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

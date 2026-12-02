@@ -1,0 +1,59 @@
+table Products
+	lineageTag: 2b084f33-8436-435d-b29f-683495741c19
+
+	column ProductID
+		dataType: string
+		lineageTag: b7dbf604-38ba-4d26-b2c4-9dadee395e7b
+		summarizeBy: none
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductName
+		dataType: string
+		lineageTag: 0ce19f86-9f01-41ab-ac8d-7b77acf1a729
+		summarizeBy: none
+		sourceColumn: ProductName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 0d906882-299b-47c7-99eb-e7dd35cb627f
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnitPrice
+		dataType: double
+		lineageTag: 403f31ce-a49c-46e2-9d5c-ae9b6977eadf
+		summarizeBy: none
+		sourceColumn: UnitPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column UnitCost
+		dataType: int64
+		formatString: 0
+		lineageTag: 8c4057e2-ccdf-4b43-9a86-253ee23f5349
+		summarizeBy: none
+		sourceColumn: UnitCost
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Products = m
+		mode: import
+		source =
+				let
+				  Source = Excel.Workbook(File.Contents("E:\PowerBI\02_Ecommerce_Sales\dataset\02-Ecommerce-Dataset.xlsx"), null, true),
+				  #"Navigation 1" = Source{[Item = "Products", Kind = "Sheet"]}[Data],
+				  #"Promoted headers" = Table.PromoteHeaders(#"Navigation 1", [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"ProductID", type text}, {"ProductName", type text}, {"Category", type text}, {"UnitPrice", type number}, {"UnitCost", Int64.Type}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

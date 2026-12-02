@@ -1,0 +1,137 @@
+table Orders
+	lineageTag: 783581c8-fefc-4d60-87f1-0c2450ea5875
+
+	measure 'Total Sales' = SUM(Orders[Sales])
+		lineageTag: 86951253-5947-4864-9629-6a4ab6e02aa3
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Profit' = SUM(Orders[Profit])
+		lineageTag: 804b2e67-b77d-4d9a-9de7-edf92cd78c52
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Profit Margin %' = DIVIDE([Total Profit], [Total Sales])
+		formatString: #,0.00%;-#,0.00%;#,0.00%
+		lineageTag: 7c3a4fa6-7cc4-444b-beba-9888df0647c9
+
+	column OrderID
+		dataType: string
+		lineageTag: b6c6a19e-63cb-4edc-a24b-d38e24ce5974
+		summarizeBy: none
+		sourceColumn: OrderID
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderDate
+		dataType: int64
+		formatString: 0
+		lineageTag: a5dfa5bf-ffce-4377-8f11-5539050e8cf1
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerID
+		dataType: string
+		lineageTag: e3a51cfd-86b3-442a-aad9-e5795941f93d
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductID
+		dataType: string
+		lineageTag: 052924f6-6fe1-460b-8a0d-be41d031cd0a
+		summarizeBy: none
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: f249d958-1107-4de6-a90e-0cf94b843fc4
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnitPrice
+		dataType: double
+		lineageTag: aec5fec4-5eac-44fb-b90a-8655cf13f523
+		summarizeBy: sum
+		sourceColumn: UnitPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Discount
+		dataType: double
+		lineageTag: 10dc79e0-7c4e-41fc-ba5e-70f0c0a591a9
+		summarizeBy: sum
+		sourceColumn: Discount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Sales
+		dataType: double
+		lineageTag: d0f6ee06-9d26-4665-bcd1-496b9abad476
+		summarizeBy: sum
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Cost
+		dataType: int64
+		formatString: 0
+		lineageTag: ef70fc2d-91ed-4956-9f6b-e910e3651b7a
+		summarizeBy: sum
+		sourceColumn: Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column Profit
+		dataType: double
+		lineageTag: 66606cd6-32ed-4e04-b731-749e79374fb3
+		summarizeBy: sum
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Status
+		dataType: string
+		lineageTag: 20523178-00be-4912-bf3c-b8f86dc7a5d3
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 0a9d3aa8-8258-44ce-bb04-e7e634cd5ff1
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Orders = m
+		mode: import
+		source =
+				let
+				  Source = Excel.Workbook(File.Contents("E:\PowerBI\02_Ecommerce_Sales\dataset\02-Ecommerce-Dataset.xlsx"), null, true),
+				  #"Navigation 1" = Source{[Item = "Orders", Kind = "Sheet"]}[Data],
+				  #"Promoted headers" = Table.PromoteHeaders(#"Navigation 1", [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"OrderID", type text}, {"OrderDate", Int64.Type}, {"CustomerID", type text}, {"ProductID", type text}, {"Quantity", Int64.Type}, {"UnitPrice", type number}, {"Discount", type number}, {"Sales", type number}, {"Cost", Int64.Type}, {"Profit", type number}, {"Status", type text}, {"Region", type text}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

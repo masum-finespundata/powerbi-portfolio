@@ -1,0 +1,59 @@
+table Calendar
+	lineageTag: c93f029e-f4a4-4860-b8f4-72df37caa2ef
+
+	column Date
+		dataType: int64
+		formatString: 0
+		lineageTag: ae55ec08-5767-4c14-ac94-24af46e24fda
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 66cc1a39-0717-47fa-ab2b-82542c5ab08b
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: 22134594-d6f3-45ae-9e40-ef81dff8f0a9
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthName
+		dataType: string
+		lineageTag: 553e0a0e-e617-46da-b20c-69d3aee63d56
+		summarizeBy: none
+		sourceColumn: MonthName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: 54dd6cd6-6994-4762-849b-e5163b12cd8a
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				  Source = Excel.Workbook(File.Contents("E:\PowerBI\02_Ecommerce_Sales\dataset\02-Ecommerce-Dataset.xlsx"), null, true),
+				  #"Navigation 1" = Source{[Item = "Calendar", Kind = "Sheet"]}[Data],
+				  #"Promoted headers" = Table.PromoteHeaders(#"Navigation 1", [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"Date", Int64.Type}, {"Year", Int64.Type}, {"Month", Int64.Type}, {"MonthName", type text}, {"Quarter", type text}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

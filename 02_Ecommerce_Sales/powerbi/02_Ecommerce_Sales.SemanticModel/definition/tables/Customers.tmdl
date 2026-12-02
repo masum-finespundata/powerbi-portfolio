@@ -1,0 +1,48 @@
+table Customers
+	lineageTag: 4d9d2b17-a965-417d-9921-ab06f39da2e3
+
+	column CustomerID
+		dataType: string
+		lineageTag: e9255c30-bfc3-4c6b-9b2b-aa47a14a8b86
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerName
+		dataType: string
+		lineageTag: e1ee314c-d3b8-4bd1-946a-fcd5a22cbac9
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: ec6a84e0-e65c-40a3-93d9-5b5cc4996a17
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerType
+		dataType: string
+		lineageTag: 413d8264-6c1c-45da-97a6-7991b4852a3b
+		summarizeBy: none
+		sourceColumn: CustomerType
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Customers = m
+		mode: import
+		source =
+				let
+				  Source = Excel.Workbook(File.Contents("E:\PowerBI\02_Ecommerce_Sales\dataset\02-Ecommerce-Dataset.xlsx"), null, true),
+				  #"Navigation 1" = Source{[Item = "Customers", Kind = "Sheet"]}[Data],
+				  #"Changed column type" = Table.TransformColumnTypes(#"Navigation 1", {{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}}),
+				  #"Promoted headers" = Table.PromoteHeaders(#"Changed column type", [PromoteAllScalars = true])
+				in
+				  #"Promoted headers"
+
+	annotation PBI_ResultType = Table
+

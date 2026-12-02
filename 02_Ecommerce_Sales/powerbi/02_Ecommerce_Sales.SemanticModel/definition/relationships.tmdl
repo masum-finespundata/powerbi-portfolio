@@ -1,0 +1,12 @@
+relationship a2496964-7f14-30c8-7891-ceadbedd80a1
+	fromColumn: Orders.ProductID
+	toColumn: Products.ProductName
+
+relationship AutoDetected_e3f907dd-53f4-4b65-bdc1-0913a0bd4be5
+	fromColumn: Orders.CustomerID
+	toColumn: Customers.CustomerID
+
+relationship 0b1731cc-2eff-426c-9db0-59821e59a976
+	fromColumn: Orders.OrderDate
+	toColumn: Calendar.Date
+
