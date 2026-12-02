@@ -72,7 +72,7 @@ table Proposals
 		mode: import
 		source =
 				let
-				  Source = Excel.Workbook(File.Contents("E:\PowerBI\01_Freelance_Marketplace\dataset\Upwork-Marketplace-Dataset.xlsx"), null, true),
+				  Source = Excel.Workbook(File.Contents("C:\Users\Hp\OneDrive\PowerBI_Data\Upwork-Marketplace-Dataset.xlsx"), null, true),
 				  #"Navigation 1" = Source{[Item = "Proposals", Kind = "Sheet"]}[Data],
 				  #"Promoted headers" = Table.PromoteHeaders(#"Navigation 1", [PromoteAllScalars = true]),
 				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"ProposalID", type text}, {"JobID", type text}, {"FreelancerID", type text}, {"ProposedRate_USD", Int64.Type}, {"ResponseTime_Hours", Int64.Type}, {"Status", type text}, {"SubmittedDate", type date}}),

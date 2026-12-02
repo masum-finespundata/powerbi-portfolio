@@ -89,7 +89,7 @@ table Freelancers
 		mode: import
 		source =
 				let
-				  Source = Excel.Workbook(File.Contents("E:\PowerBI\01_Freelance_Marketplace\dataset\Upwork-Marketplace-Dataset.xlsx"), null, true),
+				  Source = Excel.Workbook(File.Contents("C:\Users\Hp\OneDrive\PowerBI_Data\Upwork-Marketplace-Dataset.xlsx"), null, true),
 				  #"Navigation 1" = Source{[Item = "Freelancers", Kind = "Sheet"]}[Data],
 				  #"Promoted headers" = Table.PromoteHeaders(#"Navigation 1", [PromoteAllScalars = true]),
 				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"FreelancerID", type text}, {"Name", type text}, {"Country", type text}, {"Category", type text}, {"Skills", type text}, {"HourlyRate_USD", Int64.Type}, {"Rating", type number}, {"TotalJobsDone", Int64.Type}, {"JoinDate", type date}}),

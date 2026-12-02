@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "08476369e8fadfa0c38d",
+  "position": {
+    "x": 25.531914893617024,
+    "y": 1017.0212765957448,
+    "z": 7003,
+    "height": 63.829787234042556,
+    "width": 1310.6382978723404,
+    "tabOrder": 7003
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " \"Final Recommendation: Focus on VIP clients (55% of earnings), respond within 6 hours (85.64% win rate), and target Web Development for highest earnings.\"",
+                    "textStyle": {
+                      "fontFamily": "optimisticAI, optimisticAI Fallback, Optimistic, system-ui, sans-serif",
+                      "fontStyle": "italic",
+                      "fontSize": "14pt",
+                      "color": "rgba(0, 4, 9, 0.59)"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

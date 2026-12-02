@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "1123fd6115dbf95e797c",
+  "position": {
+    "x": 26.785714285714285,
+    "y": 939.28571428571422,
+    "z": 7002,
+    "height": 60.714285714285708,
+    "width": 971.42857142857133,
+    "tabOrder": 7002
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "\"Response: Fast responders (<=6h) have Win Rate 85.64% vs 34.6% overall. Speed wins jobs — respond within 6 hours.\"",
+                    "textStyle": {
+                      "fontFamily": "optimisticAI, optimisticAI Fallback, Optimistic, system-ui, sans-serif",
+                      "fontStyle": "italic",
+                      "fontSize": "14pt",
+                      "color": "rgba(0, 4, 9, 0.59)"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

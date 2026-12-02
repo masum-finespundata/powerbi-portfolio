@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "9ec77eaaadb59599d0bb",
   "position": {
-    "x": 66.291560102301787,
-    "y": 503.32480818414325,
+    "x": 53.571428571428569,
+    "y": 419.64285714285711,
     "z": 4000,
-    "height": 392.8388746803069,
-    "width": 797.95396419437338,
+    "height": 424.99999999999994,
+    "width": 766.07142857142856,
     "tabOrder": 4000
   },
   "visual": {
@@ -121,21 +121,16 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Column": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "Freelancers"
-                      }
-                    },
-                    "Property": "Rating"
+                  "SourceRef": {
+                    "Entity": "Freelancers"
                   }
                 },
-                "Function": 0
+                "Property": "Country"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ]
       }
@@ -148,6 +143,28 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Freelancer Leaderboard'"
                 }
               }
             }

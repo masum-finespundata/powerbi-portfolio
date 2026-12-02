@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "38f6f6a4f977dd400ddb",
   "position": {
-    "x": 960,
-    "y": 503.32480818414325,
+    "x": 959.04,
+    "y": 419.04,
     "z": 5000,
-    "height": 392.8388746803069,
-    "width": 375.6521739130435,
+    "height": 393.12,
+    "width": 375.84,
     "tabOrder": 5000
   },
   "visual": {
@@ -64,7 +64,51 @@
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "Clients"
+                      }
+                    },
+                    "Property": "Total Net per Client"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top Clients by Net Earnings - VIP Flag'"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "drillFilterOtherVisuals": true
   }
