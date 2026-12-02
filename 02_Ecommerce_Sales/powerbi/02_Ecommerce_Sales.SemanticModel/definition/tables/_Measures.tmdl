@@ -1,0 +1,33 @@
+table _Measures
+	lineageTag: e138bc44-9daa-4a4f-892a-ff9190ec8723
+
+	measure 'Total Sales' = SUM(Orders[Sales])
+		lineageTag: 6d34a6b4-27ef-4d89-b6b5-dafa3c3611f5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Profit' = SUM(Orders[Profit])
+		lineageTag: 4562882c-c312-4550-96a7-d819ed1761a7
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Profit Margin %' = DIVIDE([Total Profit], [Total Sales])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 3f750699-de79-462d-9241-da9b44479eb6
+
+	column Value
+		isHidden
+		formatString: 0
+		lineageTag: 085eb9b1-c688-4bd1-9b65-18ff18466f39
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = {1}
+
+	annotation PBI_Id = 634886471e4c4a3fa1233bdac9ccc96f
+

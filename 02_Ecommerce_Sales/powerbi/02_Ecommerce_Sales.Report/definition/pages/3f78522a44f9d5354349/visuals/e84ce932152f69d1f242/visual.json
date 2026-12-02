@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "54413f563723a65ac817",
+  "name": "e84ce932152f69d1f242",
   "position": {
-    "x": 960,
-    "y": 20.15748031496063,
-    "z": 2,
-    "height": 280,
-    "width": 280,
-    "tabOrder": 2
+    "x": 1123.7795275590552,
+    "y": 15.118110236220474,
+    "z": 6,
+    "height": 197,
+    "width": 285,
+    "tabOrder": 6
   },
   "visual": {
     "visualType": "cardVisual",
@@ -20,13 +20,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Orders"
+                      "Entity": "_Measures"
                     }
                   },
                   "Property": "Total Sales"
                 }
               },
-              "queryRef": "Orders.Total Sales",
+              "queryRef": "_Measures.Total Sales",
               "nativeQueryRef": "Total Sales"
             }
           ]
@@ -38,12 +38,12 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "1f65431866b47cee04a8",
+        "name": "fb63ab3d0104f736c913",
         "field": {
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "Orders"
+                "Entity": "_Measures"
               }
             },
             "Property": "Total Sales"

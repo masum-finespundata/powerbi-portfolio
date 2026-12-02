@@ -17,6 +17,7 @@ ref table Orders
 ref table Products
 ref table Customers
 ref table Calendar
+ref table _Measures
 
 ref cultureInfo en-US
 

@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "dbce257e763d9b3de95f",
+  "name": "0bd5c92aee93475426ed",
   "position": {
-    "x": 420.7874015748032,
-    "y": 20.15748031496063,
-    "z": 1,
-    "height": 280,
-    "width": 280,
-    "tabOrder": 1
+    "x": 10.078740157480315,
+    "y": 15.118110236220474,
+    "z": 4,
+    "height": 196.53543307086616,
+    "width": 284.7244094488189,
+    "tabOrder": 4
   },
   "visual": {
     "visualType": "cardVisual",
@@ -20,14 +20,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Orders"
+                      "Entity": "_Measures"
                     }
                   },
-                  "Property": "Total Profit"
+                  "Property": "Profit Margin %"
                 }
               },
-              "queryRef": "Orders.Total Profit",
-              "nativeQueryRef": "Total Profit"
+              "queryRef": "_Measures.Profit Margin %",
+              "nativeQueryRef": "Profit Margin %"
             }
           ]
         }
@@ -38,15 +38,15 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "dba1d7c4a5e669c23721",
+        "name": "ec6bf6368f303d2d771f",
         "field": {
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "Orders"
+                "Entity": "_Measures"
               }
             },
-            "Property": "Total Profit"
+            "Property": "Profit Margin %"
           }
         },
         "type": "Advanced"

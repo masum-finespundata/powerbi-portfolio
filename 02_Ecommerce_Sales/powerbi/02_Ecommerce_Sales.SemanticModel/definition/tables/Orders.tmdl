@@ -1,20 +1,6 @@
 table Orders
 	lineageTag: 783581c8-fefc-4d60-87f1-0c2450ea5875
 
-	measure 'Total Sales' = SUM(Orders[Sales])
-		lineageTag: 86951253-5947-4864-9629-6a4ab6e02aa3
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
-	measure 'Total Profit' = SUM(Orders[Profit])
-		lineageTag: 804b2e67-b77d-4d9a-9de7-edf92cd78c52
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
-	measure 'Profit Margin %' = DIVIDE([Total Profit], [Total Sales])
-		formatString: #,0.00%;-#,0.00%;#,0.00%
-		lineageTag: 7c3a4fa6-7cc4-444b-beba-9888df0647c9
-
 	column OrderID
 		dataType: string
 		lineageTag: b6c6a19e-63cb-4edc-a24b-d38e24ce5974
