@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c92a365552a7f5bc2468",
+  "position": {
+    "x": 1471.1111111111111,
+    "y": 373.33333333333331,
+    "z": 7002,
+    "height": 182.22222222222223,
+    "width": 302.22222222222223,
+    "tabOrder": 7002
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Win Rate Fast"
+                }
+              },
+              "queryRef": "_Measures.Win Rate Fast",
+              "nativeQueryRef": "Win Rate Fast"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

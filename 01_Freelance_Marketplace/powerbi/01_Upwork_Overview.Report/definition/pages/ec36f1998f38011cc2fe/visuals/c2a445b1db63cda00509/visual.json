@@ -4,10 +4,10 @@
   "position": {
     "x": 1522.1621621621623,
     "y": 840.15444015444018,
-    "z": 12001,
+    "z": 13000,
     "height": 150,
     "width": 280,
-    "tabOrder": 12001
+    "tabOrder": 13000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -67,7 +67,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'VIP'"
+                                "Value": "'Normal'"
                               }
                             }
                           ]
@@ -83,23 +83,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "969afd3f24d61df34227",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Clients"
-              }
-            },
-            "Property": "VIP Flag"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

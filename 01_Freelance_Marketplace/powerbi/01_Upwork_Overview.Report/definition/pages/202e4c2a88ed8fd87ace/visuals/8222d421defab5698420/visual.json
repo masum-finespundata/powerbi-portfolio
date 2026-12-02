@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "8222d421defab5698420",
   "position": {
-    "x": 1466.456692913386,
-    "y": 415.748031496063,
-    "z": 5002,
-    "height": 246.92913385826773,
-    "width": 302.36220472440948,
-    "tabOrder": 5002
+    "x": 1471.1111111111111,
+    "y": 595.55555555555554,
+    "z": 7000,
+    "height": 135.55555555555554,
+    "width": 302.22222222222223,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "07e67e898b3c0c30486a",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Proposals Fast"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

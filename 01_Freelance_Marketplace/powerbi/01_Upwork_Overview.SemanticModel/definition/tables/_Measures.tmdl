@@ -66,9 +66,8 @@ table _Measures
 		lineageTag: 2d40eadc-928c-4e9a-85d4-851a2db0ce5b
 
 	measure 'Win Rate Fast' = DIVIDE(CALCULATE([Total Contracts], Proposals[ResponseTime_Hours] <= 6), [Proposals Fast])
+		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: 3a065f0c-2baa-40b0-bb88-0ed71b1b0f32
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure 'Client Rank' = RANKX(ALL(Clients[ClientName]), [Total Net Earnings], , DESC)
 		formatString: 0
