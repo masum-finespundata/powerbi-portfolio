@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d9fef041691fa3b199a2",
+  "position": {
+    "x": 0,
+    "y": 948.75,
+    "z": 10000,
+    "height": 47.5,
+    "width": 1006.25,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "\"Profit Margin: Fashion 46.77% (highest), Sports 44.68%, Electronics 43.39%, Home 42.88% (lowest). Push Fashion for profit.\"",
+                    "textStyle": {
+                      "fontFamily": "optimisticAI, optimisticAI Fallback, Optimistic, system-ui, sans-serif",
+                      "fontStyle": "italic",
+                      "fontSize": "14pt",
+                      "color": "rgba(0, 4, 9, 0.59)"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

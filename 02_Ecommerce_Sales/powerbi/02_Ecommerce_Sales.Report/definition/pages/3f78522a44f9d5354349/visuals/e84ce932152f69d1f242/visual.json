@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e84ce932152f69d1f242",
   "position": {
-    "x": 1123.7795275590552,
-    "y": 15.118110236220474,
-    "z": 6,
-    "height": 197,
-    "width": 285,
-    "tabOrder": 6
+    "x": 878,
+    "y": 16,
+    "z": 3000,
+    "height": 126,
+    "width": 188,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "fb63ab3d0104f736c913",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Total Sales"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

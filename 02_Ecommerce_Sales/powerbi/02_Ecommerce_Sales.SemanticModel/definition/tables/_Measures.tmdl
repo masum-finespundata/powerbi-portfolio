@@ -15,6 +15,18 @@ table _Measures
 		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: 3f750699-de79-462d-9241-da9b44479eb6
 
+	measure 'Total Orders' = COUNTROWS(Orders)
+		formatString: 0
+		lineageTag: 01c82945-4075-4be4-a6ba-611eada8d2a5
+
+	measure 'Returned Orders' = CALCULATE(COUNTROWS(Orders), Orders[Status] = "Returned")
+		formatString: 0
+		lineageTag: ef0287eb-41fa-46f9-a8c2-e4c287566ddd
+
+	measure 'Return Rate %' = DIVIDE([Returned Orders], [Total Orders])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: be8e4b65-267c-4829-817f-8a82f6880ca1
+
 	column Value
 		isHidden
 		formatString: 0

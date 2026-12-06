@@ -17,6 +17,8 @@ table Calendar
 		summarizeBy: none
 		sourceColumn: Year
 
+		changedProperty = SortByColumn
+
 		annotation SummarizationSetBy = Automatic
 
 	column Month
@@ -33,6 +35,9 @@ table Calendar
 		lineageTag: 553e0a0e-e617-46da-b20c-69d3aee63d56
 		summarizeBy: none
 		sourceColumn: MonthName
+		sortByColumn: Month
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 

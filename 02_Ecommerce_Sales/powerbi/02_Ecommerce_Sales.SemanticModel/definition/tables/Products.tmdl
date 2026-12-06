@@ -44,6 +44,23 @@ table Products
 
 		annotation SummarizationSetBy = Automatic
 
+	column 'Total Sales per Product' = CALCULATE(SUM(Orders[Sales]))
+		lineageTag: 3f1a6fde-57e4-4822-826b-d110e5ad6e78
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Product Rank' = RANKX(ALL(Products), Products[Total Sales per Product], , DESC)
+		formatString: 0
+		lineageTag: 060076fd-d5e2-4c9a-ab0b-b04208911f61
+		summarizeBy: none
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Products = m
 		mode: import
 		source =

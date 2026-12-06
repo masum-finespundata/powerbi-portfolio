@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "cf6a60f75dc8f8ba6d93",
   "position": {
-    "x": 519.05511811023621,
-    "y": 15.118110236220474,
-    "z": 5,
-    "height": 197,
-    "width": 285,
-    "tabOrder": 5
+    "x": 297.5,
+    "y": 0,
+    "z": 2000,
+    "height": 142.5,
+    "width": 142.5,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "1633d7975d00298adb83",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Total Profit"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
