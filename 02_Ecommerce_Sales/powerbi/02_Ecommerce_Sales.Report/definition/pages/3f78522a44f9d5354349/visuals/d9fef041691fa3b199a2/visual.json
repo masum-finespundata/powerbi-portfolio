@@ -3,10 +3,10 @@
   "name": "d9fef041691fa3b199a2",
   "position": {
     "x": 0,
-    "y": 948.75,
+    "y": 948.76033057851248,
     "z": 10000,
-    "height": 47.5,
-    "width": 1006.25,
+    "height": 47.5206611570248,
+    "width": 1085.5371900826447,
     "tabOrder": 10000
   },
   "visual": {
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "\"Profit Margin: Fashion 46.77% (highest), Sports 44.68%, Electronics 43.39%, Home 42.88% (lowest). Push Fashion for profit.\"",
+                    "value": "     \"Profit Margin: Fashion 46.77% (highest), Sports 44.68%, Electronics 43.39%, Home 42.88% (lowest). Push Fashion for profit.\"",
                     "textStyle": {
                       "fontFamily": "optimisticAI, optimisticAI Fallback, Optimistic, system-ui, sans-serif",
                       "fontStyle": "italic",

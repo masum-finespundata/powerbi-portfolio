@@ -3,10 +3,10 @@
   "name": "a42bdc8bbac72fc9e4f9",
   "position": {
     "x": 0,
-    "y": 895,
+    "y": 895.04132231404958,
     "z": 0,
-    "height": 42.5,
-    "width": 838.75,
+    "height": 42.561983471074385,
+    "width": 871.07438016528931,
     "tabOrder": 0
   },
   "visual": {
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "\"Insight: Total Sales $59.72K, Total Profit $26.50K, Margin 44.37%. Next: Which Category drives Profit?\"",
+                    "value": "     \"Insight: Total Sales $59.72K, Total Profit $26.50K, Margin 44.37%. Next: Which Category drives Profit?\"",
                     "textStyle": {
                       "fontFamily": "optimisticAI, optimisticAI Fallback, Optimistic, system-ui, sans-serif",
                       "fontStyle": "italic",

@@ -26,13 +26,20 @@
               {
                 "textRuns": [
                   {
-                    "value": "Executive Summary - Upwork Marketplace",
+                    "value": "Executive Summary - Upwork Marketplace:",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontFamily": "Times New Roman",
                       "fontSize": "14pt",
                       "color": "rgba(0, 4, 9, 0.59)"
                     }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
                   }
                 ]
               },

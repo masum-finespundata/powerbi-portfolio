@@ -3,10 +3,10 @@
   "name": "409e9b1f75949949f1d0",
   "position": {
     "x": 1458,
-    "y": 610,
+    "y": 596.16,
     "z": 12000,
-    "height": 150,
-    "width": 406,
+    "height": 222.48,
+    "width": 406.08,
     "tabOrder": 12000
   },
   "visual": {
@@ -74,6 +74,35 @@
           ]
         }
       }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Year Wise Net Earnings '"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "drillFilterOtherVisuals": true
   }

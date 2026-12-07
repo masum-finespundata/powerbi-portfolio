@@ -3,10 +3,10 @@
   "name": "48dbd4374d44ff3dd725",
   "position": {
     "x": 0,
-    "y": 1007.5,
+    "y": 1007.4380165289257,
     "z": 12000,
-    "height": 41.25,
-    "width": 1056.25,
+    "height": 41.32231404958678,
+    "width": 1121.4876033057851,
     "tabOrder": 12000
   },
   "visual": {
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "\"Home is worst: Lowest Margin 42.88% + Highest Return Rate 33.90% (1 in 3 returned). Check Home product quality / description.\"",
+                    "value": "    \"Home is worst: Lowest Margin 42.88% + Highest Return Rate 33.90% (1 in 3 returned). Check Home product quality / description.\"",
                     "textStyle": {
                       "fontFamily": "optimisticAI, optimisticAI Fallback, Optimistic, system-ui, sans-serif",
                       "fontStyle": "italic",
