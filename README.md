@@ -16,6 +16,19 @@ I am developing my skills in Data Analytics and Business Intelligence. This repo
 **Tools:** Power BI, DAX (CALCULATE, RANKX, Time Intelligence), OneDrive Refresh
 **Files:** 01_Upwork_Overview.pbip + screenshots + PDF in this repo
 
+## Project 2 - E-commerce Sales Dashboard
+
+**Result:** Total Sales $59.72K, Total Profit $26.50K, Profit Margin 44.37%
+
+**Key Insights:**
+- Best Category for Profit: Fashion 46.77% margin (highest), Home 42.88% (lowest)
+- Worst Category: Home - Lowest Margin 42.88% + Highest Return Rate 33.90% (1 in 3 returned)
+- Top Product: Smart Watch (Rank 1) - Highest total sales
+- Sales by Category was flat, but Margin shows the truth - Fashion wins on profit
+
+**Tools:** Power BI, 【entity-DAX¦canonical_name=DAX】 (RANKX, CALCULATE, Return Rate), OneDrive Refresh
+**Files:** 02_Ecommerce_Sales.pbip + screenshots + PDF in this repo
+
 **Automation:** Dataset in OneDrive, Refresh in Power BI Desktop updates dashboard automatically. No Power BI Service needed for small clients.
 
 ## Skills & Tools
