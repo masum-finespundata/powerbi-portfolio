@@ -3,10 +3,10 @@
   "name": "31dae9989bc60d7de480",
   "position": {
     "x": 0,
-    "y": 926.66666666666663,
+    "y": 778.16901408450713,
     "z": 1,
-    "height": 51.111111111111107,
-    "width": 1426.6666666666667,
+    "height": 47.887323943661976,
+    "width": 1455.6338028169014,
     "tabOrder": 1
   },
   "visual": {
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "\"Top Product: Smart Watch (Rank 1) — highest total sales. Best Category for Profit: Fashion at 46.77% margin. Worst Category: Home at 42.88% margin + 33.90% return rate.\"",
+                    "value": "        \"Top Product: Smart Watch (Rank 1) — highest total sales. Best Category for Profit: Fashion at 46.77% margin. Worst Category: Home at 42.88% margin + 33.90% return rate.\"",
                     "textStyle": {
                       "fontFamily": "optimisticAI, optimisticAI Fallback, Optimistic, system-ui, sans-serif",
                       "fontStyle": "italic",

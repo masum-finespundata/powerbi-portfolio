@@ -33,6 +33,21 @@ table Customers
 
 		annotation SummarizationSetBy = Automatic
 
+	column 'Total Sales per Customer' = COALESCE(CALCULATE(SUM(Orders[Sales])), 0)
+		lineageTag: 6de5e4ef-561f-488e-9f55-b51926e3bddf
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Customer Rank' = RANKX(ALL(Customers), Customers[Total Sales per Customer], , DESC)
+		formatString: 0
+		lineageTag: 3e110bec-71ed-4b1d-897c-69f3564afca5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Customers = m
 		mode: import
 		source =
