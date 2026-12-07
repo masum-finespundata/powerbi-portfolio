@@ -1,0 +1,20 @@
+Hi [Client Name],
+
+I saw your job for [E-commerce Sales Dashboard / Marketplace Dashboard]. I just built 2 similar dashboards:
+
+1. Upwork Marketplace: $351K earnings, found VIP clients bring 55% of earnings, fast responders win 85.64%
+2. E-commerce Sales: $59.72K sales, found Fashion has highest margin 46.77%, Home has 33.90% return rate
+
+For your project, I will deliver:
+- Overview page with KPIs + filters
+- Category / Region / Product breakdown
+- Profit Margin + Return Rate analysis
+- OneDrive refresh setup so your dashboard updates automatically
+- PDF + screenshots + PBIP file
+
+Timeline: 3-4 days, 2 revisions included.
+
+Can I see a sample of your data (5-10 rows, no real customer names) to confirm scope?
+
+Thanks,
+Masum
