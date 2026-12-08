@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "ab41e987b6b9f96cd9ad",
+  "position": {
+    "x": 49.206349206349209,
+    "y": 622.22222222222217,
+    "z": 10,
+    "height": 33.333333333333336,
+    "width": 1123.8095238095239,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "   \"Insight 3 -",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "optimisticAI, optimisticAI Fallback, Optimistic, system-ui, sans-serif",
+                      "fontStyle": "italic",
+                      "fontSize": "14pt",
+                      "color": "rgba(0, 4, 9, 0.59)"
+                    }
+                  },
+                  {
+                    "value": "Top Customer is Customer 59 (Returning) with $2389.13 sales. New customers bring $30K total vs Returning $29.72K — almost equal, retention\" is key.",
+                    "textStyle": {
+                      "fontFamily": "optimisticAI, optimisticAI Fallback, Optimistic, system-ui, sans-serif",
+                      "fontStyle": "italic",
+                      "fontSize": "16px",
+                      "color": "rgba(0, 4, 9, 0.59)"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
