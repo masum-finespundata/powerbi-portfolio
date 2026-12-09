@@ -1,0 +1,36 @@
+table _Measures
+	lineageTag: fb961d11-5abe-4464-beff-7b1e5adc6964
+
+	measure 'Total Employees' = COUNTROWS(Employees)
+		formatString: 0
+		lineageTag: 24b12a77-b330-4186-bb1e-a77e5441faf5
+
+	measure 'Attrition Count' = CALCULATE(COUNTROWS(Employees), Employees[Attrition] = "Yes")
+		formatString: 0
+		lineageTag: 3a24bbe2-585b-4b55-aace-9c2e03525194
+
+	measure 'Attrition Rate %' = DIVIDE([Attrition Count], [Total Employees])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a1fd20bf-fa5c-4b57-babe-f1ca78771c71
+
+	column Column1
+		dataType: string
+		isHidden
+		lineageTag: 57377e0d-9c28-4265-bb79-aa8a91c6eb58
+		summarizeBy: none
+		sourceColumn: Column1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				  Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t])
+				in
+				  Source
+
+	annotation PBI_ResultType = Table
+
