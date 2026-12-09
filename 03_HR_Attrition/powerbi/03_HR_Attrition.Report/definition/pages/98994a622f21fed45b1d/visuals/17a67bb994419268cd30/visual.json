@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "17a67bb994419268cd30",
+  "position": {
+    "x": 1455.3191489361702,
+    "y": 280.85106382978722,
+    "z": 5,
+    "height": 278.72340425531917,
+    "width": 208.51063829787236,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Years at Company"
+                }
+              },
+              "queryRef": "_Measures.Avg Years at Company",
+              "nativeQueryRef": "Avg Years at Company"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6225de3478818850b5be",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Avg Years at Company"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

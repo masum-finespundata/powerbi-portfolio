@@ -13,6 +13,17 @@ table _Measures
 		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: a1fd20bf-fa5c-4b57-babe-f1ca78771c71
 
+	measure 'Avg Monthly Income' = AVERAGE(Employees[MonthlyIncome])
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: ea48a8b6-9e3e-4b64-869b-882ae05ac156
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Avg Years at Company' = AVERAGE(Employees[YearsAtCompany])
+		lineageTag: 48b1b727-79a1-4fe8-b5fd-954893bdebed
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column Column1
 		dataType: string
 		isHidden

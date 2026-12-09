@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "58fe0303d9dc9aa6adbd",
+  "position": {
+    "x": 59.574468085106389,
+    "y": 148.93617021276597,
+    "z": 11,
+    "height": 74.468085106382986,
+    "width": 1829.7872340425533,
+    "tabOrder": 11
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "HR Attrition Dashboard - Overview",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "ui-monospace, SF Mono, Menlo, Monaco, monospace",
+                      "fontSize": "16pt",
+                      "color": "#000000"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
