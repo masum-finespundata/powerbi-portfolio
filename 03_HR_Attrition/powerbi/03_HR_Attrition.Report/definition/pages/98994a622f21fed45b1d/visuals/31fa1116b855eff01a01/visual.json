@@ -4,10 +4,10 @@
   "position": {
     "x": 414.89361702127661,
     "y": 648.936170212766,
-    "z": 9,
+    "z": 8000,
     "height": 342.85714285714289,
     "width": 318.57142857142861,
-    "tabOrder": 9
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -71,37 +71,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "ed42a4b7bcf02ad656d3",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Employees"
-              }
-            },
-            "Property": "Department"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "e5495cbffb0de292b810",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Avg Monthly Income"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

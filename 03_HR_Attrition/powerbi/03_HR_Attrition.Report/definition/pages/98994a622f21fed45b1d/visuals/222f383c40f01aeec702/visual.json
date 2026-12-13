@@ -4,10 +4,10 @@
   "position": {
     "x": 348.936170212766,
     "y": 278.72340425531917,
-    "z": 1,
+    "z": 0,
     "height": 280.85106382978722,
     "width": 225.53191489361703,
-    "tabOrder": 1
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "2db91b46b6b2d003f8d7",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Attrition Rate %"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

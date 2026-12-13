@@ -4,10 +4,10 @@
   "position": {
     "x": 931.91489361702133,
     "y": 278.72340425531917,
-    "z": 3,
+    "z": 2000,
     "height": 278.72340425531917,
     "width": 219.14893617021278,
-    "tabOrder": 3
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "b2734b5175ab3b06693c",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Total Employees"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

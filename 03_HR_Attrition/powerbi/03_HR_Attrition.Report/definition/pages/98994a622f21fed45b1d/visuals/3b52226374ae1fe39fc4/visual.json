@@ -4,10 +4,10 @@
   "position": {
     "x": 59.574468085106389,
     "y": 648.936170212766,
-    "z": 6,
+    "z": 5000,
     "height": 342.85714285714289,
     "width": 318.57142857142861,
-    "tabOrder": 6
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -71,37 +71,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "fea8c330101bb50c8129",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Employees"
-              }
-            },
-            "Property": "Department"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "3f4a7df936168e22db96",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Attrition Rate %"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

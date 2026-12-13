@@ -4,10 +4,10 @@
   "position": {
     "x": 1455.3191489361702,
     "y": 280.85106382978722,
-    "z": 5,
+    "z": 4000,
     "height": 278.72340425531917,
     "width": 208.51063829787236,
-    "tabOrder": 5
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "6225de3478818850b5be",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Avg Years at Company"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

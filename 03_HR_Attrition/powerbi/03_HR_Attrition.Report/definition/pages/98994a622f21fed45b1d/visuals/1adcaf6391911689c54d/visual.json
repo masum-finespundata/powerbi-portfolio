@@ -4,10 +4,10 @@
   "position": {
     "x": 1187.2340425531916,
     "y": 280.85106382978722,
-    "z": 4,
+    "z": 3000,
     "height": 278.72340425531917,
     "width": 223.40425531914894,
-    "tabOrder": 4
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "e3dd7892fea07316c792",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Avg Monthly Income"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

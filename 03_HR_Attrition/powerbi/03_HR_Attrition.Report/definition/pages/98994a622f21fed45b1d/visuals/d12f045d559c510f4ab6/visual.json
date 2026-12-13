@@ -4,10 +4,10 @@
   "position": {
     "x": 1129.7872340425533,
     "y": 648.936170212766,
-    "z": 8,
+    "z": 7000,
     "height": 342.85714285714289,
     "width": 465.71428571428572,
-    "tabOrder": 8
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -71,37 +71,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "0cd38b29a93c4e5876d4",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Employees"
-              }
-            },
-            "Property": "JobRole"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "b9b0501f77fa29cc4d4e",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Attrition Count"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
