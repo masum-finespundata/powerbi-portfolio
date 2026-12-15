@@ -1,0 +1,19 @@
+Subject: HR Attrition Dashboard - Delivered - 3 Pages
+
+Hi,
+
+Your HR Attrition Dashboard for 200 employees is complete.
+
+Key Findings:
+1. Overall Attrition Rate: 28.5% - 57 out of 200 employees left
+2. Highest Attrition: HR Department - 32.4%
+3. Overtime Impact: Overtime employees leave at 35.2% vs 21.1% for No Overtime
+4. Attrition Risk: 48 employees (24%) are High-Risk - Overtime = Yes + Low Income or < 3 Years
+
+Files:
+1. 03_HR_Attrition_Dashboard.pbix - 3 Pages: 01_Overview, 02_Attrition Risk, 03_Summary
+2. 03_HR_Attrition_Dataset.xlsx - 200 rows
+
+Next Step: Start with Attrition Risk employees in HR and Operations from Page 2 table. Review Overtime policy first.
+
+Thanks,

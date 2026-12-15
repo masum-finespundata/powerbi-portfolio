@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "071b890a029a03a12848",
+  "position": {
+    "x": 226,
+    "y": 22,
+    "z": 8,
+    "height": 56,
+    "width": 1244,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "High-Risk Analysis - Who Will Leave Next?",
+                    "textStyle": {
+                      "fontFamily": "ui-monospace, SF Mono, Menlo, Monaco, monospace",
+                      "fontSize": "24pt",
+                      "color": "#000000"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

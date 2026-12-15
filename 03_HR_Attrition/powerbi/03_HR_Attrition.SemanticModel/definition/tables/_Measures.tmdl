@@ -24,6 +24,14 @@ table _Measures
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	measure 'High-Risk Count' = CALCULATE(COUNTROWS(Employees), Employees[Risk Flag] = "High-Risk")
+		formatString: 0
+		lineageTag: 9ef713c0-d2b5-44cb-9478-d120d6f11b6e
+
+	measure 'High-Risk %' = DIVIDE([High-Risk Count], [Total Employees])
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 9d95091e-6ecf-4145-b3a4-9c5fbd32b66e
+
 	column Column1
 		dataType: string
 		isHidden

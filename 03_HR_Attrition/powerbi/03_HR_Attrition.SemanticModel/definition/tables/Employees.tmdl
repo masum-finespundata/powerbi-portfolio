@@ -85,6 +85,20 @@ table Employees
 
 		annotation SummarizationSetBy = Automatic
 
+	column 'Risk Flag' = ```
+			
+			IF(
+			    Employees[Overtime] = "Yes" && 
+			    (Employees[MonthlyIncome] < 7000 || Employees[YearsAtCompany] < 3),
+			    "High-Risk",
+			    "Low-Risk"
+			)
+			```
+		lineageTag: 91b763c6-4647-4809-bbfb-ac0f9f40e8fd
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Employees = m
 		mode: import
 		source =
